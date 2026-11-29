@@ -3,6 +3,8 @@
 This linter leaves the database untouched. Use xdb_rewrite.py for the separate
 offline rewrite of the pinned artifact pair. Counts reflect registry entries.
 """
+# Why needed: lets reviewers inspect and lint proposed menu registrations before
+# the separate, explicitly scoped xDb rewrite is performed.
 import argparse
 import hashlib
 import json
@@ -206,3 +208,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
