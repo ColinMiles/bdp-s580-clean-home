@@ -2,6 +2,8 @@
 plougher/squashfs-tools squashfs_compat.h and unsquash-3.c.
 No image code is executed; only directories and regular files are materialized.
 """
+# Why needed: supplies an independent read-only extraction for comparison with
+# the primary parser, reducing the chance that one parser validates itself.
 import collections, functools, hashlib, json, pathlib, struct, zlib
 
 BASE = pathlib.Path(__file__).resolve().parent
@@ -178,3 +180,4 @@ finally:
        entries=inventory)
     (BASE/'sqfs_inventory.json').write_text(json.dumps(report,indent=2,ensure_ascii=True),encoding='utf-8')
     print(json.dumps({k:v for k,v in report.items() if k not in ('entries','superblock')},indent=2))
+
