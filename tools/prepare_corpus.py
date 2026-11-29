@@ -3,6 +3,8 @@
 Only our Python reference extractor is run; no code from the firmware is run.
 Symlinks remain recorded metadata. Requires about 300 MB of free space.
 """
+# Why needed: creates a fresh, repeatable offline workspace from the owner's
+# official BIN/ID pair, keeping source inputs separate from generated evidence.
 import argparse
 import json
 from pathlib import Path
@@ -47,3 +49,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
