@@ -4,6 +4,8 @@ The two shipped ARM mutation routines run in a bounded instruction interpreter.
 The sole external operation maps a generation-checked node ID to an in-memory
 block. Filesystem, transactions, OS calls and device IO are outside that model.
 """
+# Why needed: makes the reviewed menu-registration change reproducible while
+# constraining mutations to known records and recorded source hashes.
 import argparse
 import json
 import struct
@@ -309,3 +311,4 @@ def main():
 
 if __name__=='__main__':
     main()
+
