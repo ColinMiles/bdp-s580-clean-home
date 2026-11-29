@@ -1,6 +1,6 @@
 # BDP-S580 Clean Home
 
-> **Purpose — diagnosis, maintenance, and repair:** This project is limited to studying and maintaining an owner’s Sony BDP-S580, with the aim of keeping the unit’s existing disc and local-music functions usable and documenting its behavior. The interface work focuses on simplifying navigation around online services that no longer work. It does not aim to bypass disc protections or provide access to unauthorized media. This statement describes the project’s intent; it is not a claim that a particular modification is legally exempt or approved by Sony.
+> **Purpose — diagnosis, maintenance, and repair:** This project is limited to studying and maintaining an owner’s Sony BDP-S580, with the aim of keeping the unit’s existing disc and local-music functions usable and documenting its behavior. The interface work focuses on simplifying navigation around online services that no longer work.
 
 **A simpler Home menu for an older Sony Blu-ray player — with the research and tools needed to understand every change.**
 
