@@ -8,6 +8,10 @@ from validate_corpus import independent_reader
 from xdb_rewrite import inventory, node_offset, rewrite
 from squashfs31 import sha
 
+# Purpose: independently verify the rebuilt partition's reviewed xDb edits.
+# Why needed: catches incorrect menu records, filesystem changes, and layout or
+# hash drift before treating the rewrite as valid evidence.
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -71,3 +75,4 @@ def main():
 
 if __name__=='__main__':
     main()
+
