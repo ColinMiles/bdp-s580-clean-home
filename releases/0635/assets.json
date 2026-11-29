@@ -1,7 +1,7 @@
 {
   "version": "M07.R.0635",
   "publication": "not published",
-  "hardware_test": "pending",
+  "hardware_test": "owner tested on player; reports it works great; detailed test matrix not recorded",
   "files": [
     {
       "name": "BDP-S580-clean-home-0635-experimental.iso",
@@ -51,3 +51,4 @@
   ],
   "source_rebuild": "byte-identical ISO reproduced from the original Sony BIN/ID; tar and 7-Zip readback passed"
 }
+
