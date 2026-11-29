@@ -1,4 +1,6 @@
 """Check current documentation, release identities, and publication hygiene."""
+# Why needed: catches broken local links, mismatched release identity data, and
+# accidental inclusion of generated or private material before publication.
 from pathlib import Path
 import hashlib
 import json
@@ -44,3 +46,4 @@ for item in assets['files']:
         if p.stat().st_size != item['bytes'] or hashlib.sha256(p.read_bytes()).hexdigest() != item['sha256']:errors.append('release asset mismatch: '+item['name'])
 print(json.dumps(dict(source_files=scanned,current_document_links=links,local_assets_verified=checked,errors=errors),indent=2))
 sys.exit(bool(errors))
+
