@@ -9,6 +9,9 @@ import struct
 from menu_plan import Registry,descriptor,lint,PlanError
 from elf_contract import ELF,EvidenceError,replay
 
+# Why needed: checks the intended registration plan and reviewed code evidence
+# against the supplied corpus before any separate rewrite step is run.
+
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -84,3 +87,4 @@ def main():
 
 if __name__=='__main__':
     main()
+
