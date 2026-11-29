@@ -1,12 +1,14 @@
 # BDP-S580 Clean Home
 
+> **Purpose — diagnosis, maintenance, and repair:** This project is limited to studying and maintaining an owner’s Sony BDP-S580, with the aim of keeping the unit’s existing disc and local-music functions usable and documenting its behavior. The interface work focuses on simplifying navigation around online services that no longer work. It does not aim to bypass disc protections or provide access to unauthorized media. This statement describes the project’s intent; it is not a claim that a particular modification is legally exempt or approved by Sony.
+
 **A simpler Home menu for an older Sony Blu-ray player — with the research and tools needed to understand every change.**
 
-This project explores Sony BDP-S580 firmware **M07.R.0631**, preserves its working disc and local-music playback, and removes obsolete online-service entries from the everyday interface. The aim is straightforward: **Play Disc and Settings**, with less clutter and clearer navigation.
+This project examines Sony BDP-S580 firmware **M07.R.0631**, preserves its working disc and local-music playback, and removes obsolete online-service entries from the everyday interface. The aim is straightforward: **Play Disc and Settings**, with less clutter and clearer navigation for continued local use.
 
 The work grew from offline firmware inspection into owner-tested CD updates. It includes a compiled PRML reader/writer, a physical xDb registry editor, a fixed-layout SquashFS 3.1 rebuild tool, and a reproducible update-image builder.
 
-**Latest experiment: M07.R.0635. Latest owner-confirmed installation and music/movie playback: M07.R.0634.** The 0635 image passed offline checks; its installation, highlight behavior, and appearance still need a hardware report. This is an independent research project, not a Sony release.
+**Latest experiment: M07.R.0635.** The owner reports that 0635 was tested on the player and works great; detailed disc-format and menu-test results are not recorded. This is an independent research project, not a Sony release.
 
 ## Start here
 
@@ -42,7 +44,7 @@ This describes routing, not a screenshot or a new tile-based renderer. Sony's ca
 | 0632 | Initial browser registration experiment | Owner reported acceptance, all nine update steps, and a working player |
 | 0633 | Browser, Skype, Lfx/online menu omissions, including Network | Owner reported the Network-menu change worked |
 | 0634 | Play Disc + Settings; local music routed into Play Disc; existing play handlers used | Owner confirmed installation and continued music/movie playback |
-| 0635 | Remove Erase BD Data, Video Search, and Music Search from Home; improve heading size, spacing, and selection contrast | Offline validation passed; hardware test pending |
+| 0635 | Remove Erase BD Data, Video Search, and Music Search from Home; improve heading size, spacing, and selection contrast | Owner reports successful on-player test and that it works great; detailed test matrix not recorded |
 
 The package version advances, while the compiled System Information label remains **M07.R.0631**. The version label alone does not identify which custom package was installed.
 
