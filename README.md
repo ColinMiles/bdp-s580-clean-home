@@ -73,6 +73,8 @@ dist/0635/                   Local ISO/BIN/ID bundle; ignored by Git
 
 Large generated payloads are intended as **GitHub release assets**, not objects in Git history. A source checkout requires the original Sony firmware to rebuild. The prepared local `dist/0635` folder contains the most recent ISO and its extracted BIN/ID pair; an [asset manifest](releases/0635/assets.json) records their identities. Publication status is explicit in that manifest.
 
+To rebuild, you need the original Sony `MSB07-FW.BIN` and `.ID`, Python 3.11+, an ISO-capable libarchive `tar`, and an installed libdeflate library. The builder outputs the ISO, BIN/ID pair, SHA256SUMS, and a validation report. [Build instructions and exact command](docs/build.md).
+
 ## Boundaries
 
 The supported research profile is this exact S580/M07 input pair. Related models are not validated by these results. Removing a Home entry does not prove every alternate native/IPC launch path is disabled. No startup-speed improvement has been measured. The external initrd, complete early mount sequence, and failed-flash recovery remain unresolved. A firmware update can leave a player unusable; ordinary settings reset is not a verified firmware restore.
