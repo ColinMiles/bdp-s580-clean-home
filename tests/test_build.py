@@ -1,3 +1,8 @@
+"""Unit tests for build helpers, including rejection of unsafe patch inputs.
+
+Why needed: checks hash, bounds, and image-template guards on small fixtures so
+bad inputs fail before a full firmware build is attempted.
+"""
 import base64
 import copy
 import json
@@ -80,3 +85,4 @@ class IsoTemplateTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
