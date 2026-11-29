@@ -22,5 +22,5 @@ For an earlier custom CD, the owner reports that the player prompted for the upd
 
 All regular filesystem contents and inode/table metadata are checked against the requested replacements. The partition length, file lengths, image layout, and known inner/outer integrity fields are preserved or recalculated. The finished ISO is extracted with both tar and 7-Zip and checked byte-for-byte. `validation.json`, `menu-check.json`, `layout-check.json`, and `delta-check.json` record the results.
 
-0634 installation and music/movie playback are owner-confirmed. 0635 installation, focus, and rendering remain pending hardware testing. A reinstall of an older-numbered CD and recovery from an interrupted or failed flash are not established.
+0634 installation and music/movie playback are owner-confirmed. The owner has now tested 0635 on the player and reports that it works great. Exact disc formats, menu/focus checks, and controlled performance measurements were not provided. A reinstall of an older-numbered CD and recovery from an interrupted or failed flash are not established.
 
