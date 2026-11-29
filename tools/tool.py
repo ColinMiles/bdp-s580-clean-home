@@ -1,4 +1,6 @@
 """Offline CLI. Run `python tool.py --help`. Outputs must not already exist."""
+# Why needed: gives the documented workflow one interface for offline inspection
+# and evidence generation without running firmware code.
 import argparse
 import json
 from pathlib import Path
@@ -70,3 +72,4 @@ if __name__ == '__main__':
     except (ValueError,KeyError,OSError) as exc:
         print(f'ERROR: {exc}',file=sys.stderr)
         sys.exit(1)
+
