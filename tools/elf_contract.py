@@ -4,6 +4,8 @@ This is an evidence verifier, not a decompiler or a whole-program call-graph
 proof. Anonymous function boundaries and semantic interpretations are supplied
 by the reviewed manifest. Uses only the Python standard library.
 """
+# Why needed: replays reviewed static evidence deterministically, so menu
+# analysis can check ARM routines without executing firmware code.
 import argparse
 import hashlib
 import json
@@ -218,3 +220,4 @@ def main():
 
 if __name__=='__main__':
     main()
+
