@@ -79,6 +79,7 @@ The supported research profile is this exact S580/M07 input pair. Related models
 
 ## Prior work
 
-Malcolm Stagg's [Project BDP](https://malcolmstagg.com/bdp-s390.html) is an important reference and the inspiration for this project's topic-oriented presentation. Its [firmware-format write-up](https://malcolmstagg.com/bdp/s390-firmware.html) documents useful earlier work on Sony's update container. This project records its own S580-specific evidence and does not inherit other models' compatibility or recovery claims.
+**Acknowledgment:** This project is inspired by and gives credit to Malcolm Stagg's [Project BDP](https://malcolmstagg.com/bdp-s390.html), an important earlier resource on Sony Blu-ray firmware research. Stagg's [BDP-S390 firmware-format write-up](https://malcolmstagg.com/bdp/s390-firmware.html) informed the background for this work, and the clear, topic-by-topic presentation of Project BDP inspired this project's documentation structure. The S580 tools, observations, and test results here are specific to this investigation; they do not imply compatibility with other models or reproduce Stagg's software.
 
 See [third-party attribution](THIRD_PARTY.md) and [licensing status](LICENSING.md). Sony's firmware and bundled components retain their own ownership and terms.
+
