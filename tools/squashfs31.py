@@ -4,6 +4,8 @@ The writer intentionally keeps the original superblock, inode/directory/fragment
 and lookup tables, all file sizes and every compressed slot length unchanged.
 It never materializes symlinks or runs files from the image.
 """
+# Why needed: reads the device's legacy SquashFS variant and rebuilds fixed-size
+# file slots without shifting partition data or changing image layout.
 from collections import Counter, OrderedDict
 import hashlib
 import struct
@@ -317,3 +319,4 @@ class Image:
                       all_inode_metadata_unchanged=True, all_table_offsets_unchanged=True,
                       metadata_and_trailer_byte_identical=True, device_compatibility='not tested')
         return bytes(output), report
+
