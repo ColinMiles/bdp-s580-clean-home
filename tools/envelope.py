@@ -4,6 +4,8 @@ This module remains a read-only baseline verifier. The separately reviewed
 ../build.py performs the narrow 0635 insertion and validates its known integrity
 fields. The opaque initrd remains unchanged; XOR is not signature validation.
 """
+# Why needed: checks the stock update container and supports exact baseline
+# reconstruction, giving the build a known reference before filesystem edits.
 import functools
 import operator
 import struct
@@ -125,3 +127,4 @@ def reconstruct_unchanged(encoded, encoded_id, table, inverse, filesystem):
     require(rebuilt == encoded, 'no-change firmware reconstruction differs')
     # The ID and every known/opaque field remain exactly the original bytes.
     return rebuilt, encoded_id, report
+
