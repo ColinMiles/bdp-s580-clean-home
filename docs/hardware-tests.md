@@ -4,7 +4,7 @@ This table records owner reports, not automated laboratory measurements. Reports
 
 | Build | Installation / use reported | What remains unrecorded |
 |---|---|---|
-| 0632 | Accepted as M07.R.0632; all nine update steps; player works; System Information still 0631 | Per-format playback matrix, timings, recovery |
+| 0632 | Accepted as M07.R.0632; owner reports update prompt, all nine update steps, reboot, and automatic CD ejection; player works; System Information still 0631 | Per-format playback matrix, timings, recovery |
 | 0633 | Network-menu removal reported working | Full per-format regression and timing data |
 | 0634 | Successful installation; music and movies continue to play | Detailed disc identifiers/formats and controlled timings |
 | 0635 | Offline integrity and filesystem checks passed | Installation, rendering, default selection, and playback on hardware |
@@ -32,3 +32,4 @@ Unexpected behavior:
 ```
 
 Do not include serial numbers, account details, or network credentials. For performance comparisons, use the same discs, settings, network condition, and timing definitions on both builds. No measured speedup is claimed yet.
+
