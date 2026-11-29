@@ -2,6 +2,8 @@
 
 Never connects to, burns media for, or installs firmware on a player.
 """
+# Why needed: provides one reproducible, hash-guarded path from official inputs
+# to the experimental ISO and its offline validation evidence.
 import argparse
 import base64
 import ctypes
@@ -215,3 +217,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
