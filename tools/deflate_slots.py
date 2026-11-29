@@ -3,6 +3,8 @@
 No bytes are appended after Adler32. Empty blocks are inside the stream and
 consume the entire fixed slot. A rejected fit never changes the image.
 """
+# Why needed: changed compressed files must fit their original SquashFS slots;
+# this module checks exact-size streams before the partition is rebuilt.
 import struct
 import zlib
 
@@ -248,3 +250,4 @@ def compress_exact(plain, size):
                 deflate_end(result[2:-4], len(plain))
                 return result
     raise FitError(f'no exact compressed fit: slot={size}, smallest tried={best}')
+
