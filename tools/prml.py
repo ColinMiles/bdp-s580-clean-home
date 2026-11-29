@@ -3,6 +3,8 @@
 The allocation formula is corroborated by libX2's xRODOM decompressor and the
 M07.R.0631 resource corpus. This is not a general XML or arbitrary PRML codec.
 """
+# Why needed: decodes and encodes the observed compiled resource format so menu
+# resources can be inspected or checked without treating them as plain XML.
 import json
 import re
 import struct
@@ -167,3 +169,4 @@ def decode(data):
 
 def to_json(data):
     return json.dumps(decode(data), indent=2, ensure_ascii=False) + '\n'
+
