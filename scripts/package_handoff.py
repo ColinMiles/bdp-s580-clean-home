@@ -1,4 +1,6 @@
 """Archive committed source and the verified local release, without Git secrets."""
+# Why needed: creates a portable handoff containing tracked source and
+# checksum-verified release assets, tied to the exact Git commit.
 import argparse
 import hashlib
 import json
@@ -48,3 +50,4 @@ def main():
 
 
 if __name__=='__main__':main()
+
