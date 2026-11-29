@@ -1,4 +1,6 @@
 """Format/negative tests that do not need the copyrighted firmware corpus."""
+# Why needed: exercises format handling and malformed-input rejection without
+# requiring Sony firmware files or creating modified firmware artifacts.
 import copy
 import random
 import struct
@@ -111,3 +113,4 @@ class DeflateTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)
+
