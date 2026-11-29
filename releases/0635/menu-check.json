@@ -1,0 +1,60 @@
+{
+  "stock_sha256": "fa4282456bf4737a790eac0a927e08fd820f5533a8f60cff777f48275c5a93f5",
+  "sha256": "d820b6c3c5e614a5e40d1bcd60f2aef4228795246302345d87ae8e4619c57500",
+  "file_size": 98304,
+  "removed": {
+    "category/02": "Category_Photo",
+    "category/03": "Category_Music",
+    "category/10": "Category_Lfx",
+    "plugin/02": "Plugin_Photo_DLNA",
+    "plugin/03": "Plugin_Photo",
+    "plugin/04": "Plugin_Music_Party",
+    "plugin/05": "Plugin_Music_DLNA",
+    "plugin/07": "Plugin_Video_DLNA",
+    "plugin/10": "Plugin_Lfx",
+    "plugin/50": "Plugin_WebBrowser",
+    "plugin/53": "Plugin_Skype",
+    "plugin/09": "Plugin_Buda",
+    "plugin/51": "Plugin_VideoExplorer",
+    "plugin/52": "Plugin_MusicExplorer"
+  },
+  "categories": [
+    "pack:xMB_Category_Video/xml/xMB_Category_Video.xml",
+    "pack:xMB_Category_Settings/xml/xMB_Category_Settings.xml;;order=1"
+  ],
+  "retained_plugins": [
+    {
+      "path": "/system/xMB/plugin/01",
+      "resource": "pack:xMB_Plugin_Settings/xml/xMB_Plugin_Settings.xml",
+      "category": 0,
+      "wait": 1
+    },
+    {
+      "path": "/system/xMB/plugin/06",
+      "resource": "pack:xMB_Plugin_Music/xml/xMB_Plugin_Music.xml",
+      "category": 0,
+      "wait": 1
+    },
+    {
+      "path": "/system/xMB/plugin/08",
+      "resource": "pack:xMB_Plugin_Video/xml/xMB_Plugin_Video.xml",
+      "category": 0,
+      "wait": 1
+    },
+    {
+      "path": "/system/xMB/plugin/11",
+      "resource": "pack:xMB_Plugin_Radio/xml/xMB_Plugin_Radio.xml",
+      "category": 0,
+      "wait": 1
+    },
+    {
+      "path": "/system/xMB/plugin/12",
+      "resource": "pack:xMB_Plugin_Input/xml/xMB_Plugin_Input.xml",
+      "category": 0,
+      "wait": 1
+    }
+  ],
+  "expected_ready": 5,
+  "reachable_keys": 655,
+  "free_slots": 239
+}

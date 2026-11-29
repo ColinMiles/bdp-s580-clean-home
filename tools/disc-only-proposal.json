@@ -1,0 +1,246 @@
+{
+  "kind": "logical proposal only; no firmware patch",
+  "omit_registrations": [
+    {
+      "path": "/system/xMB/plugin/50",
+      "node_id": "0x35e0",
+      "file_offset": 13760,
+      "name": "50",
+      "type_byte": 3,
+      "value_node_id": "0x3620",
+      "value": "pack:xMB_Plugin_WebBrowser/xml/xMB_Plugin_WebBrowser.xml;;wait=1"
+    },
+    {
+      "path": "/system/xMB/plugin/53",
+      "node_id": "0x36a0",
+      "file_offset": 13952,
+      "name": "53",
+      "type_byte": 7,
+      "value_node_id": "0x36e0",
+      "value": "pack:xMB_Plugin_Skype/xml/xMB_Plugin_Skype.xml;;wait=1"
+    },
+    {
+      "path": "/system/xMB/plugin/10",
+      "node_id": "0x10160",
+      "file_offset": 16704,
+      "name": "10",
+      "type_byte": 6,
+      "value_node_id": "0x101a0",
+      "value": "pack:xMB_Plugin_Lfx/xml/xMB_Plugin_Lfx.xml;;wait=1"
+    },
+    {
+      "path": "/system/xMB/category/10",
+      "node_id": "0x3520",
+      "file_offset": 13568,
+      "name": "10",
+      "type_byte": 7,
+      "value_node_id": "0x3560",
+      "value": "pack:xMB_Category_Lfx/xml/xMB_Category_Lfx.xml"
+    }
+  ],
+  "explicitly_retain": [
+    {
+      "path": "/system/xMB/plugin/01",
+      "node_id": "0x3460",
+      "file_offset": 13376,
+      "name": "01",
+      "type_byte": 2,
+      "value_node_id": "0x34a0",
+      "value": "pack:xMB_Plugin_Settings/xml/xMB_Plugin_Settings.xml;;wait=1"
+    },
+    {
+      "path": "/system/xMB/plugin/08",
+      "node_id": "0x100a0",
+      "file_offset": 16512,
+      "name": "08",
+      "type_byte": 7,
+      "value_node_id": "0x100e0",
+      "value": "pack:xMB_Plugin_Video/xml/xMB_Plugin_Video.xml;;wait=1"
+    },
+    {
+      "path": "/system/xMB/plugin/09",
+      "node_id": "0x3fa0",
+      "file_offset": 16256,
+      "name": "09",
+      "type_byte": 2,
+      "value_node_id": "0x3fe0",
+      "value": "pack:xMB_Plugin_Buda/xml/xMB_Plugin_Buda.xml;;wait=1"
+    },
+    {
+      "path": "/system/xMB/plugin/51",
+      "node_id": "0x3820",
+      "file_offset": 14336,
+      "name": "51",
+      "type_byte": 6,
+      "value_node_id": "0x3860",
+      "value": "pack:xMB_Plugin_VideoExplorer/xml/xMB_Plugin_VideoExplorer.xml;;wait=1"
+    },
+    {
+      "path": "/system/xMB/plugin/52",
+      "node_id": "0x39a0",
+      "file_offset": 14720,
+      "name": "52",
+      "type_byte": 3,
+      "value_node_id": "0x39e0",
+      "value": "pack:xMB_Plugin_MusicExplorer/xml/xMB_Plugin_MusicExplorer.xml;;wait=1"
+    },
+    {
+      "path": "/system/xMB/category/00",
+      "node_id": "0x3760",
+      "file_offset": 14144,
+      "name": "00",
+      "type_byte": 2,
+      "value_node_id": "0x37a0",
+      "value": "pack:xMB_Category_Video/xml/xMB_Category_Video.xml"
+    },
+    {
+      "path": "/system/xMB/category/01",
+      "node_id": "0x3360",
+      "file_offset": 13120,
+      "name": "01",
+      "type_byte": 0,
+      "value_node_id": "0x33a0",
+      "value": "pack:xMB_Category_Settings/xml/xMB_Category_Settings.xml;;order=0"
+    },
+    {
+      "path": "/system/xMB/category/03",
+      "node_id": "0x38e0",
+      "file_offset": 14528,
+      "name": "03",
+      "type_byte": 3,
+      "value_node_id": "0x3920",
+      "value": "pack:xMB_Category_Music/xml/xMB_Category_Music.xml"
+    }
+  ],
+  "original_tree_nodes": 669,
+  "proposed_tree_nodes": 665,
+  "validation": {
+    "all_regular_files_sha256_match_inventory": 1816,
+    "mismatches": []
+  },
+  "unresolved": [
+    "xDb runtime Open/Find/Iterate and active model database selection",
+    "complete runtime reachability beyond the documented static scan",
+    "component integrity, on-device update acceptance, and recovery from failure to boot",
+    "baseline and post-change DVD/Blu-ray playback and timing"
+  ],
+  "revision": "physical-registry-validation-v3",
+  "readiness_contract": {
+    "registry_root": -2,
+    "root_name": "system",
+    "consumer_va": "0x22d728",
+    "count_message": "0x64",
+    "ready_message": "0x66",
+    "expected_before": 16,
+    "expected_after": 13,
+    "queue_before": 16,
+    "queue_after": 13,
+    "rule": "omit the logical rows so both queued resources and wait contributions are removed",
+    "not_equivalent": [
+      "delete payload while keeping row",
+      "change wait=1 to wait=0",
+      "fake ready notification"
+    ],
+    "physical_registry_written": true
+  },
+  "native_control_requirements": {
+    "separate_from_XMB": true,
+    "startup_units": [
+      {
+        "feature": "browser",
+        "init_call": "0x7ae598",
+        "register_call": "0x7ae5a0",
+        "sync_start_call": "0x7ae5b0"
+      },
+      {
+        "feature": "BBC browser",
+        "init_call": "0x7ae5e8",
+        "register_call": "0x7ae5f0",
+        "sync_start_call": "0x7ae600"
+      },
+      {
+        "feature": "RUI browser",
+        "init_call": "0x7ae638",
+        "register_call": "0x7ae640",
+        "sync_start_call": "0x7ae650"
+      },
+      {
+        "feature": "Vudu",
+        "init_call": "0x7ae758",
+        "register_call": "0x7ae760",
+        "sync_start_call": "0x7ae770"
+      },
+      {
+        "feature": "Skype",
+        "init_call": "0x7ae7bc",
+        "register_call": "0x7ae7c4",
+        "sync_start_call": "0x7ae7e0",
+        "existing_guard": "d_md_support_skype"
+      }
+    ],
+    "launch_entries": [
+      {
+        "feature": "browser",
+        "entry": "0x723a60",
+        "result_write": "0x8d5d84"
+      },
+      {
+        "feature": "Vudu",
+        "entry": "0x727a98",
+        "result_write": "0x8d5884"
+      },
+      {
+        "feature": "Skype",
+        "entry": "0x7b6940",
+        "result_write": "0x8d5a08"
+      }
+    ],
+    "rule": "paired feature-specific whole startup-unit omission and native entry failure gates before state changes",
+    "completion": "retain CPlayback wrappers so existing native failure code reaches Pi output",
+    "pitfall": "native start entries ignore AMB resume failure and otherwise return zero",
+    "preserve": [
+      "core playback register/start 0x7ae550/0x7ae560",
+      "BD+ and disc initialization",
+      "shared AMB/app managers",
+      "generic Playback",
+      "firmware updater",
+      "shared libraries and payload files"
+    ],
+    "patches_written": false
+  },
+  "remaining_gates": [
+    "xDb runtime Open/Find/Iterate and active model database selection",
+    "complete runtime reachability beyond the documented static scan",
+    "component integrity, on-device update acceptance, and recovery from failure to boot",
+    "baseline and post-change DVD/Blu-ray playback and timing"
+  ],
+  "service_updater_control_requirements": {
+    "module": "xMB_Plugin_Lfx.rel",
+    "launch_entry": "0x2dc0",
+    "launch_callers": {
+      "easy_setup": "0x3238",
+      "menu_callback": "0x3494",
+      "selected_service": "0x4c40",
+      "message_dispatch": "0x543c"
+    },
+    "refresh_timer_callback": "0x2bb8",
+    "check_update": "0x2b40",
+    "restart_timer": "0x3928",
+    "check_callback": "0x8318",
+    "service_list_writer": "xLfxNetService.rel:0x1ec94",
+    "virtual_path": "lfxroot:bivl/service_list.xml",
+    "rule": "if Lfx can still instantiate, cover all launch routes, timer creation and callback restarts with valid completion",
+    "preserve_real_firmware_updater": true,
+    "patches_written": false
+  },
+  "physical_registry_validation": {
+    "scope": "offline copy of the exact original registry",
+    "retained_keys": 665,
+    "freed_slots": 12,
+    "registry_size": 98304,
+    "fixed_layout_squashfs_readback_regular_files": 1816,
+    "native_launch_guards_applied": false,
+    "modified_update_package_created": false,
+    "device_tested": false
+  }
+}

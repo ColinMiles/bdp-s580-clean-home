@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.ps1 text eol=crlf
+SHA256SUMS text eol=lf
+# Preserve exact release receipts; their hashes describe downloadable assets.
+releases/0635/** -text whitespace=cr-at-eol

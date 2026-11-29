@@ -1,0 +1,88 @@
+{
+  "replay": [
+    {
+      "provider": "",
+      "home": "",
+      "file_browser": ""
+    },
+    {
+      "provider": "M",
+      "home": "M",
+      "file_browser": "M"
+    },
+    {
+      "provider": "Musi",
+      "home": "Musi",
+      "file_browser": "Musi"
+    },
+    {
+      "provider": "Music",
+      "home": "Video",
+      "file_browser": "Music"
+    },
+    {
+      "provider": "MusicExplorer",
+      "home": "MusicExplorer",
+      "file_browser": "MusicExplorer"
+    },
+    {
+      "provider": "music",
+      "home": "music",
+      "file_browser": "music"
+    },
+    {
+      "provider": "Video",
+      "home": "Video",
+      "file_browser": "Video"
+    },
+    {
+      "provider": "VideoExplorer",
+      "home": "VideoExplorer",
+      "file_browser": "VideoExplorer"
+    },
+    {
+      "provider": "Music_DLNA",
+      "home": "Music_DLNA",
+      "file_browser": "Music_DLNA"
+    },
+    {
+      "provider": "Photo",
+      "home": "Photo",
+      "file_browser": "Photo"
+    },
+    {
+      "provider": "Settings",
+      "home": "Settings",
+      "file_browser": "Settings"
+    },
+    {
+      "provider": "Network",
+      "home": "Network",
+      "file_browser": "Network"
+    }
+  ],
+  "disc_actions": {
+    "Video": {
+      "key6": [
+        4,
+        22660
+      ],
+      "play_key168": [
+        4,
+        22660
+      ],
+      "symbol": "_ZN16xMB_Plugin_Video16VideoPlayHandlerEPvjjPKcii"
+    },
+    "Music": {
+      "key6": [
+        2,
+        20592
+      ],
+      "play_key168": [
+        2,
+        20592
+      ],
+      "symbol": "_ZN16xMB_Plugin_Music16MusicPlayHandlerEPvjjPKcii"
+    }
+  }
+}

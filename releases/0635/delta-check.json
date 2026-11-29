@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "source_version": "M07.R.0634",
+  "package_version": "M07.R.0635",
+  "source_hardware_evidence": "Owner reports 0634 installed and still plays music and movies; 2026-11-28",
+  "logical_files_changed_from_0634": [
+    "res/X2/__system/hsinchuReg.xdb",
+    "res/X2/__system/xml/xMBarDesignData.prml"
+  ],
+  "regular_files_compared": 1816,
+  "filesystem_entries_compared": 2084,
+  "removed_registrations": [
+    "/system/xMB/plugin/09",
+    "/system/xMB/plugin/51",
+    "/system/xMB/plugin/52"
+  ],
+  "all_remaining_registry_records_unchanged": true,
+  "expected_ready": 5,
+  "native_binaries_unchanged_from_0634": true,
+  "partition_and_file_layout_unchanged": true,
+  "iso_layout_outside_member_extents_unchanged": true,
+  "known_integrity_checks": "PASS",
+  "rejected_invalid_profile_and_core_omissions": 5,
+  "iso_sha256": "8c3822c1e0eb39f19b1a27af4404e92f38008649737fc31b8752c30bc51945b4",
+  "hardware_0635": "pending",
+  "focus": "No native override; unwanted rows removed; disc/USB/saved-selection behavior requires player test",
+  "default_linter_regression": "stock and 0634 pass initial-conservative profile"
+}

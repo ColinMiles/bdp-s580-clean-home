@@ -1,0 +1,1138 @@
+{
+  "format": "reviewed-arm-evidence-v1",
+  "scope": "M07.R.0631 static menu lifecycle and native launch routes; no device execution",
+  "artifacts": [
+    {
+      "path": "usr/local/lib/libX2.so",
+      "sha256": "9aefe5f671c036fc59f6a64f523b3d7e61eaf0f5ca6add912e2a39d463d9c99c",
+      "claims": [
+        {
+          "id": "consumer-literal--xMB-category",
+          "kind": "pic_string",
+          "address": "0x22dba4",
+          "base": "0x4575f8",
+          "expected": "/xMB/category"
+        },
+        {
+          "id": "consumer-literal-order",
+          "kind": "pic_string",
+          "address": "0x22dbac",
+          "base": "0x4575f8",
+          "expected": "order"
+        },
+        {
+          "id": "consumer-literal--xMB-plugin",
+          "kind": "pic_string",
+          "address": "0x22dbb0",
+          "base": "0x4575f8",
+          "expected": "/xMB/plugin"
+        },
+        {
+          "id": "consumer-literal-wait",
+          "kind": "pic_string",
+          "address": "0x22dbb4",
+          "base": "0x4575f8",
+          "expected": "wait"
+        },
+        {
+          "id": "explicit-system-root-name",
+          "kind": "pic_string",
+          "address": "0x238540",
+          "base": "0x4575f8",
+          "expected": "system"
+        },
+        {
+          "id": "shipped-default-database",
+          "kind": "pointer",
+          "address": "0x45e7f4",
+          "expected": "0x352ecc"
+        },
+        {
+          "id": "shipped-default-database-name",
+          "kind": "cstring",
+          "address": "0x352ecc",
+          "expected": "boot:hsinchuReg.xdb"
+        },
+        {
+          "id": "root-xdb-find-interface",
+          "kind": "pointer",
+          "address": "0x45f570",
+          "symbol": "xDb_Find"
+        },
+        {
+          "id": "minus-three-selects-default-root",
+          "kind": "branch",
+          "address": "0x238488",
+          "target": "0x238524",
+          "link": false
+        },
+        {
+          "id": "minus-two-selects-system-root",
+          "kind": "branch",
+          "address": "0x238490",
+          "target": "0x238508",
+          "link": false
+        },
+        {
+          "id": "root-minus-three-test",
+          "kind": "bytes",
+          "address": "0x238474",
+          "hex": "030071e3",
+          "interpretation": "cmn r1,#3: explicit default-root selector"
+        },
+        {
+          "id": "root-minus-two-test",
+          "kind": "bytes",
+          "address": "0x23848c",
+          "hex": "020071e3",
+          "interpretation": "cmn r1,#2: explicit system-root selector"
+        },
+        {
+          "id": "interface-xRegistry_GetString",
+          "kind": "pointer",
+          "address": "0x4604b8",
+          "symbol": "xRegistry_GetString"
+        },
+        {
+          "id": "interface-xRegistry_IteratorCreate",
+          "kind": "pointer",
+          "address": "0x4604d0",
+          "symbol": "xRegistry_IteratorCreate"
+        },
+        {
+          "id": "interface-xRegistry_IteratorNext",
+          "kind": "pointer",
+          "address": "0x4604d4",
+          "symbol": "xRegistry_IteratorNext"
+        },
+        {
+          "id": "interface-xRegistry_IteratorDestroy",
+          "kind": "pointer",
+          "address": "0x4604d8",
+          "symbol": "xRegistry_IteratorDestroy"
+        },
+        {
+          "id": "interface-xApp_GetInterface",
+          "kind": "pointer",
+          "address": "0x45fc84",
+          "symbol": "xApp_GetInterface"
+        },
+        {
+          "id": "interface-xApp_Queue",
+          "kind": "pointer",
+          "address": "0x45f818",
+          "symbol": "xApp_Queue"
+        },
+        {
+          "id": "interface-xApp_GetAppByFilename",
+          "kind": "pointer",
+          "address": "0x45f7e8",
+          "symbol": "xApp_GetAppByFilename"
+        },
+        {
+          "id": "reviewed-branch-0x22dac8",
+          "kind": "branch",
+          "address": "0x22dac8",
+          "symbol": "strcmp",
+          "link": true
+        },
+        {
+          "id": "reviewed-branch-0x22dadc",
+          "kind": "branch",
+          "address": "0x22dadc",
+          "symbol": "strtol",
+          "link": true
+        },
+        {
+          "id": "reviewed-branch-0x22db7c",
+          "kind": "branch",
+          "address": "0x22db7c",
+          "symbol": "xMB_BroadcastMessage",
+          "link": true
+        },
+        {
+          "id": "reviewed-branch-0x2f8ae8",
+          "kind": "branch",
+          "address": "0x2f8ae8",
+          "symbol": "_ZN16XLauncherAppBase14AddReadyPluginEi",
+          "link": true
+        },
+        {
+          "id": "reviewed-branch-0x2f8bf8",
+          "kind": "branch",
+          "address": "0x2f8bf8",
+          "symbol": "_ZN16XLauncherAppBase23SetNumPluginToWaitReadyEj",
+          "link": true
+        },
+        {
+          "id": "reviewed-branch-0x29c148",
+          "kind": "branch",
+          "address": "0x29c148",
+          "symbol": "_ZN16XLauncherAppBase16OnAllPluginReadyEv",
+          "link": false
+        },
+        {
+          "id": "reviewed-branch-0x2a6c44",
+          "kind": "branch",
+          "address": "0x2a6c44",
+          "symbol": "_ZN16XLauncherAppBase15OnHandleMessageEPvii",
+          "link": true
+        },
+        {
+          "id": "mainloop-calls-consumer",
+          "kind": "branch",
+          "address": "0x22e8d4",
+          "target": "0x22d728",
+          "link": true
+        },
+        {
+          "id": "consumer-appends-plugin-resource",
+          "kind": "branch",
+          "address": "0x22db04",
+          "target": "0x22cf00",
+          "link": true
+        },
+        {
+          "id": "numeric-wait-accumulation",
+          "kind": "bytes",
+          "address": "0x22dae0",
+          "hex": "007087e0",
+          "interpretation": "add r7,r7,r0: sum parsed wait values"
+        },
+        {
+          "id": "publish-wait-count-argument",
+          "kind": "bytes",
+          "address": "0x22db6c",
+          "hex": "0710a0e1",
+          "interpretation": "mov r1,r7"
+        },
+        {
+          "id": "publish-count-message",
+          "kind": "bytes",
+          "address": "0x22db78",
+          "hex": "6400a0e3",
+          "interpretation": "mov r0,#0x64"
+        },
+        {
+          "id": "plugin-poll-interface",
+          "kind": "bytes",
+          "address": "0x22fb44",
+          "hex": "10f093e5",
+          "interpretation": "ldr pc,[r3,#0x10], xApp_GetAppByFilename slot"
+        },
+        {
+          "id": "plugin-queue-interface",
+          "kind": "bytes",
+          "address": "0x22fbdc",
+          "hex": "40f093e5",
+          "interpretation": "ldr pc,[r3,#0x40], xApp_Queue slot"
+        },
+        {
+          "id": "queue-once-field",
+          "kind": "bytes",
+          "address": "0x22fbcc",
+          "hex": "043185e5",
+          "interpretation": "str r3,[r4,#0x104]: mark queued before xApp_Queue"
+        },
+        {
+          "id": "broadcast-ready-message",
+          "kind": "bytes",
+          "address": "0x2fb458",
+          "hex": "6600a0e3",
+          "interpretation": "mov r0,#0x66"
+        },
+        {
+          "id": "broadcast-ready-dispatch",
+          "kind": "bytes",
+          "address": "0x2fb464",
+          "hex": "14f093e5",
+          "interpretation": "ldr pc,[r3,#0x14] through m_xMB_IF"
+        },
+        {
+          "id": "ready-handler-selector",
+          "kind": "bytes",
+          "address": "0x2f8754",
+          "hex": "660052e3",
+          "interpretation": "cmp r2,#0x66"
+        },
+        {
+          "id": "count-handler-selector",
+          "kind": "bytes",
+          "address": "0x2f8bec",
+          "hex": "640052e3",
+          "interpretation": "cmp r2,#0x64"
+        },
+        {
+          "id": "store-expected-count",
+          "kind": "bytes",
+          "address": "0x2fa784",
+          "hex": "7c1180e5",
+          "interpretation": "str r1,[r0,#0x17c]"
+        },
+        {
+          "id": "zero-count-completion",
+          "kind": "bytes",
+          "address": "0x2fa794",
+          "hex": "bcf093e5",
+          "interpretation": "ldr pc,[r3,#0xbc] if count==0"
+        },
+        {
+          "id": "append-observed-ready",
+          "kind": "bytes",
+          "address": "0x2fa8cc",
+          "hex": "703184e5",
+          "interpretation": "str r3,[r4,#0x170] after increment"
+        },
+        {
+          "id": "read-expected-count",
+          "kind": "bytes",
+          "address": "0x2fa8e4",
+          "hex": "7c2194e5",
+          "interpretation": "ldr r2,[r4,#0x17c]"
+        },
+        {
+          "id": "read-observed-count",
+          "kind": "bytes",
+          "address": "0x2fa8e8",
+          "hex": "703194e5",
+          "interpretation": "ldr r3,[r4,#0x170]"
+        },
+        {
+          "id": "compare-counts",
+          "kind": "bytes",
+          "address": "0x2fa8ec",
+          "hex": "030052e1",
+          "interpretation": "cmp r2,r3"
+        },
+        {
+          "id": "unequal-count-return",
+          "kind": "bytes",
+          "address": "0x2fa8f0",
+          "hex": "7080bd18",
+          "interpretation": "popne {r4,r5,r6,pc}"
+        },
+        {
+          "id": "equal-count-completion",
+          "kind": "bytes",
+          "address": "0x2fa900",
+          "hex": "bcf093e5",
+          "interpretation": "ldr pc,[r3,#0xbc]"
+        },
+        {
+          "id": "ready-already-complete-gate",
+          "kind": "bytes",
+          "address": "0x2fa89c",
+          "hex": "400010e3",
+          "interpretation": "tst r0,#0x40"
+        },
+        {
+          "id": "all-ready-set-mask",
+          "kind": "bytes",
+          "address": "0x2fa7b0",
+          "hex": "4000a0e3",
+          "interpretation": "mov r0,#0x40"
+        },
+        {
+          "id": "all-ready-set-flags",
+          "kind": "bytes",
+          "address": "0x2fa7b8",
+          "hex": "00f193e5",
+          "interpretation": "ldr pc,[r3,#0x100]"
+        },
+        {
+          "id": "all-ready-app-message",
+          "kind": "bytes",
+          "address": "0x2fa7fc",
+          "hex": "3320a0e3",
+          "interpretation": "mov r2,#0x33"
+        },
+        {
+          "id": "vtable-_ZTV16XLauncherAppBase-0xbc",
+          "kind": "pointer",
+          "address": "0x453f34",
+          "symbol": "_ZN16XLauncherAppBase16OnAllPluginReadyEv",
+          "interpretation": "primary vptr is vtable symbol+8; slot 0xbc"
+        },
+        {
+          "id": "vtable-_ZTV8xMBarApp-0xbc",
+          "kind": "pointer",
+          "address": "0x450f64",
+          "symbol": "_ZN8xMBarApp16OnAllPluginReadyEv",
+          "interpretation": "primary vptr is vtable symbol+8; slot 0xbc"
+        },
+        {
+          "id": "playback-vtable-0x74",
+          "kind": "pointer",
+          "address": "0x456fdc",
+          "symbol": "_ZN18xXIF_CStubPlayback14pbk_vudu_startEPi"
+        },
+        {
+          "id": "playback-vtable-0x78",
+          "kind": "pointer",
+          "address": "0x456fe0",
+          "symbol": "_ZN18xXIF_CStubPlayback15pbk_skype_startEPi"
+        },
+        {
+          "id": "playback-vtable-0x7c",
+          "kind": "pointer",
+          "address": "0x456fe4",
+          "symbol": "_ZN18xXIF_CStubPlayback17pbk_browser_startERA513_KcS2_Pi"
+        }
+      ]
+    },
+    {
+      "path": "res/X2/__system/bin/xMB_Plugin_WebBrowser.rel",
+      "sha256": "6fed2c40ef62b2c6b6521ab9cd87f4932323cc43c56b6e13329083244ceb645b",
+      "claims": [
+        {
+          "id": "feature-ready-xMB_Plugin_WebBrowser.rel",
+          "kind": "branch",
+          "address": "0x2414",
+          "symbol": "_ZN13XmbPluginBase20BroadcastPluginReadyEv",
+          "link": false,
+          "interpretation": "normal feature initializer supplies a ready notification"
+        },
+        {
+          "id": "branch-30f4",
+          "kind": "branch",
+          "address": "0x30f4",
+          "target": "0x302c",
+          "link": true
+        },
+        {
+          "id": "branch-3038",
+          "kind": "branch",
+          "address": "0x3038",
+          "target": "0x2f44",
+          "link": true
+        },
+        {
+          "id": "bytes-308c",
+          "kind": "bytes",
+          "address": "0x308c",
+          "hex": "04f09ce5",
+          "interpretation": "xMB app interface launch slot+4 appid0x3c"
+        }
+      ]
+    },
+    {
+      "path": "res/X2/__system/bin/xMB_Plugin_Skype.rel",
+      "sha256": "122401b6fbac1054e2db2e87647522bcbd4e99b4da7fb8faec34b56aa37b38f7",
+      "claims": [
+        {
+          "id": "feature-ready-xMB_Plugin_Skype.rel",
+          "kind": "branch",
+          "address": "0x2798",
+          "symbol": "_ZN13XmbPluginBase20BroadcastPluginReadyEv",
+          "link": false,
+          "interpretation": "normal feature initializer supplies a ready notification"
+        },
+        {
+          "id": "branch-325c",
+          "kind": "branch",
+          "address": "0x325c",
+          "target": "0x31ec",
+          "link": true
+        },
+        {
+          "id": "branch-31f8",
+          "kind": "branch",
+          "address": "0x31f8",
+          "target": "0x30fc",
+          "link": true
+        },
+        {
+          "id": "bytes-3220",
+          "kind": "bytes",
+          "address": "0x3220",
+          "hex": "04f09ce5",
+          "interpretation": "xMB app interface launch slot+4 appid0x11"
+        }
+      ]
+    },
+    {
+      "path": "res/X2/__system/bin/xMB_Plugin_Lfx.rel",
+      "sha256": "9492c65e80c0f280a5d4db94584d6802860fb2f40f00fda400a3112e3a88b9c0",
+      "claims": [
+        {
+          "id": "feature-ready-xMB_Plugin_Lfx.rel",
+          "kind": "branch",
+          "address": "0x5e4c",
+          "symbol": "_ZN13XmbPluginBase20BroadcastPluginReadyEv",
+          "link": true,
+          "interpretation": "normal feature initializer supplies a ready notification"
+        }
+      ]
+    },
+    {
+      "path": "usr/local/bin/bdpprog",
+      "sha256": "46881e089d022a15c41248f80ccb9ccf273f37faf9ef61307cf8b3aa718be9b8",
+      "claims": [
+        {
+          "id": "branch-7ae598",
+          "kind": "branch",
+          "address": "0x7ae598",
+          "target": "0x7fc144",
+          "link": true
+        },
+        {
+          "id": "branch-7ae5a0",
+          "kind": "branch",
+          "address": "0x7ae5a0",
+          "target": "0x7b462c",
+          "link": true
+        },
+        {
+          "id": "branch-7ae5b0",
+          "kind": "branch",
+          "address": "0x7ae5b0",
+          "target": "0x7b4470",
+          "link": true
+        },
+        {
+          "id": "branch-7ae5e8",
+          "kind": "branch",
+          "address": "0x7ae5e8",
+          "target": "0x727db4",
+          "link": true
+        },
+        {
+          "id": "branch-7ae5f0",
+          "kind": "branch",
+          "address": "0x7ae5f0",
+          "target": "0x7b462c",
+          "link": true
+        },
+        {
+          "id": "branch-7ae600",
+          "kind": "branch",
+          "address": "0x7ae600",
+          "target": "0x7b4470",
+          "link": true
+        },
+        {
+          "id": "branch-7ae638",
+          "kind": "branch",
+          "address": "0x7ae638",
+          "target": "0x85ff4c",
+          "link": true
+        },
+        {
+          "id": "branch-7ae640",
+          "kind": "branch",
+          "address": "0x7ae640",
+          "target": "0x7b462c",
+          "link": true
+        },
+        {
+          "id": "branch-7ae650",
+          "kind": "branch",
+          "address": "0x7ae650",
+          "target": "0x7b4470",
+          "link": true
+        },
+        {
+          "id": "branch-7ae758",
+          "kind": "branch",
+          "address": "0x7ae758",
+          "target": "0x724e58",
+          "link": true
+        },
+        {
+          "id": "branch-7ae760",
+          "kind": "branch",
+          "address": "0x7ae760",
+          "target": "0x7b462c",
+          "link": true
+        },
+        {
+          "id": "branch-7ae770",
+          "kind": "branch",
+          "address": "0x7ae770",
+          "target": "0x7b4470",
+          "link": true
+        },
+        {
+          "id": "branch-7ae794",
+          "kind": "branch",
+          "address": "0x7ae794",
+          "target": "0x9100b4",
+          "link": true
+        },
+        {
+          "id": "branch-7ae7bc",
+          "kind": "branch",
+          "address": "0x7ae7bc",
+          "target": "0x72b3b8",
+          "link": true
+        },
+        {
+          "id": "branch-7ae7c4",
+          "kind": "branch",
+          "address": "0x7ae7c4",
+          "target": "0x7b462c",
+          "link": true
+        },
+        {
+          "id": "branch-7ae7e0",
+          "kind": "branch",
+          "address": "0x7ae7e0",
+          "target": "0x7b4470",
+          "link": true
+        },
+        {
+          "id": "branch-7ae550",
+          "kind": "branch",
+          "address": "0x7ae550",
+          "target": "0x7b462c",
+          "link": true
+        },
+        {
+          "id": "branch-7ae560",
+          "kind": "branch",
+          "address": "0x7ae560",
+          "target": "0x7b4470",
+          "link": true
+        },
+        {
+          "id": "branch-7b44a4",
+          "kind": "branch",
+          "address": "0x7b44a4",
+          "target": "0x7b43b4",
+          "link": false
+        },
+        {
+          "id": "branch-7b43cc",
+          "kind": "branch",
+          "address": "0x7b43cc",
+          "target": "0x7b436c",
+          "link": true
+        },
+        {
+          "id": "branch-7b43ec",
+          "kind": "branch",
+          "address": "0x7b43ec",
+          "target": "0x7b4008",
+          "link": false
+        },
+        {
+          "id": "branch-7b405c",
+          "kind": "branch",
+          "address": "0x7b405c",
+          "target": "0x1199b18",
+          "link": true
+        },
+        {
+          "id": "branch-7b2d60",
+          "kind": "branch",
+          "address": "0x7b2d60",
+          "target": "0x7b09e4",
+          "link": true
+        },
+        {
+          "id": "branch-7b0b1c",
+          "kind": "branch",
+          "address": "0x7b0b1c",
+          "target": "0x1199b28",
+          "link": true
+        },
+        {
+          "id": "branch-1199b88",
+          "kind": "branch",
+          "address": "0x1199b88",
+          "target": "0x1199590",
+          "link": true
+        },
+        {
+          "id": "branch-1199728",
+          "kind": "branch",
+          "address": "0x1199728",
+          "target": "0x119934c",
+          "link": true
+        },
+        {
+          "id": "branch-7b4b48",
+          "kind": "branch",
+          "address": "0x7b4b48",
+          "target": "0x7b45f0",
+          "link": true
+        },
+        {
+          "id": "branch-7b4628",
+          "kind": "branch",
+          "address": "0x7b4628",
+          "target": "0x7b4008",
+          "link": false
+        },
+        {
+          "id": "branch-7b2d90",
+          "kind": "branch",
+          "address": "0x7b2d90",
+          "target": "0x7b27a8",
+          "link": true
+        },
+        {
+          "id": "branch-7b2a14",
+          "kind": "branch",
+          "address": "0x7b2a14",
+          "target": "0x1199b1c",
+          "link": true
+        },
+        {
+          "id": "branch-1199b1c",
+          "kind": "branch",
+          "address": "0x1199b1c",
+          "target": "0x1199384",
+          "link": false
+        },
+        {
+          "id": "branch-7b6998",
+          "kind": "branch",
+          "address": "0x7b6998",
+          "target": "0x7b4af4",
+          "link": true
+        },
+        {
+          "id": "branch-727b24",
+          "kind": "branch",
+          "address": "0x727b24",
+          "target": "0x7b4af4",
+          "link": true
+        },
+        {
+          "id": "branch-723cf4",
+          "kind": "branch",
+          "address": "0x723cf4",
+          "target": "0x7b4af4",
+          "link": true
+        },
+        {
+          "id": "branch-725594",
+          "kind": "branch",
+          "address": "0x725594",
+          "target": "0x726b7c",
+          "link": true
+        },
+        {
+          "id": "branch-7255a0",
+          "kind": "branch",
+          "address": "0x7255a0",
+          "target": "0x725f0c",
+          "link": true
+        },
+        {
+          "id": "branch-7250dc",
+          "kind": "branch",
+          "address": "0x7250dc",
+          "target": "0x7266f8",
+          "link": true
+        },
+        {
+          "id": "branch-72687c",
+          "kind": "branch",
+          "address": "0x72687c",
+          "target": "0x725bb0",
+          "link": true
+        },
+        {
+          "id": "branch-725bd8",
+          "kind": "branch",
+          "address": "0x725bd8",
+          "target": "0x52d880",
+          "link": true
+        },
+        {
+          "id": "branch-725c44",
+          "kind": "branch",
+          "address": "0x725c44",
+          "target": "0x52cd88",
+          "link": true
+        },
+        {
+          "id": "branch-7fcde4",
+          "kind": "branch",
+          "address": "0x7fcde4",
+          "target": "0x712ba0",
+          "link": true
+        },
+        {
+          "id": "branch-7fc9b0",
+          "kind": "branch",
+          "address": "0x7fc9b0",
+          "target": "0x712b60",
+          "link": true
+        },
+        {
+          "id": "branch-7fcaa8",
+          "kind": "branch",
+          "address": "0x7fcaa8",
+          "target": "0x7fea70",
+          "link": true
+        },
+        {
+          "id": "branch-7feba4",
+          "kind": "branch",
+          "address": "0x7feba4",
+          "target": "0x131777c",
+          "link": true
+        },
+        {
+          "id": "branch-7a63bc",
+          "kind": "branch",
+          "address": "0x7a63bc",
+          "target": "0x131777c",
+          "link": true
+        },
+        {
+          "id": "branch-72af24",
+          "kind": "branch",
+          "address": "0x72af24",
+          "target": "0x131777c",
+          "link": true
+        },
+        {
+          "id": "branch-13178bc",
+          "kind": "branch",
+          "address": "0x13178bc",
+          "target": "0x1317478",
+          "link": true
+        },
+        {
+          "id": "branch-13174bc",
+          "kind": "branch",
+          "address": "0x13174bc",
+          "target": "0x52d880",
+          "link": true
+        },
+        {
+          "id": "branch-1317554",
+          "kind": "branch",
+          "address": "0x1317554",
+          "target": "0x52cd88",
+          "link": true
+        },
+        {
+          "id": "branch-1317578",
+          "kind": "branch",
+          "address": "0x1317578",
+          "target": "0x52cd88",
+          "link": true
+        },
+        {
+          "id": "branch-72b98c",
+          "kind": "branch",
+          "address": "0x72b98c",
+          "target": "0x749418",
+          "link": true
+        },
+        {
+          "id": "branch-72b594",
+          "kind": "branch",
+          "address": "0x72b594",
+          "target": "0x748cf0",
+          "link": true
+        },
+        {
+          "id": "branch-748f90",
+          "kind": "branch",
+          "address": "0x748f90",
+          "target": "0x749218",
+          "link": false
+        },
+        {
+          "id": "branch-748ff8",
+          "kind": "branch",
+          "address": "0x748ff8",
+          "target": "0x1571da0",
+          "link": true
+        },
+        {
+          "id": "branch-749048",
+          "kind": "branch",
+          "address": "0x749048",
+          "target": "0x1571da0",
+          "link": true
+        },
+        {
+          "id": "branch-8d57f8",
+          "kind": "branch",
+          "address": "0x8d57f8",
+          "target": "0x727a98",
+          "link": true
+        },
+        {
+          "id": "branch-8d597c",
+          "kind": "branch",
+          "address": "0x8d597c",
+          "target": "0x7b6940",
+          "link": true
+        },
+        {
+          "id": "branch-8d5d14",
+          "kind": "branch",
+          "address": "0x8d5d14",
+          "target": "0x723a60",
+          "link": true
+        },
+        {
+          "id": "bytes-7adc70",
+          "kind": "bytes",
+          "address": "0x7adc70",
+          "hex": "020050e364d04de2fb02001a",
+          "interpretation": "application_notify argument0==2 guard"
+        },
+        {
+          "id": "bytes-7b4494",
+          "kind": "bytes",
+          "address": "0x7b4494",
+          "hex": "0110a0e30400a0e10120a0e1",
+          "interpretation": "AMB sync_start uses command1, sync1"
+        },
+        {
+          "id": "bytes-7b4614",
+          "kind": "bytes",
+          "address": "0x7b4614",
+          "hex": "0510a0e10430a0e10200a0e39820a0e3",
+          "interpretation": "AMB resume uses command2"
+        },
+        {
+          "id": "bytes-7b0af4",
+          "kind": "bytes",
+          "address": "0x7b0af4",
+          "hex": "1c0087e2",
+          "interpretation": "c_app_start argument0=&registration+0x1c"
+        },
+        {
+          "id": "bytes-11999bc",
+          "kind": "bytes",
+          "address": "0x11999bc",
+          "hex": "00f096e5",
+          "interpretation": "init callback offset0 in copied callbacks"
+        },
+        {
+          "id": "bytes-11998c4",
+          "kind": "bytes",
+          "address": "0x11998c4",
+          "hex": "00005be3b3ffff1a",
+          "interpretation": "resume once guard fp"
+        },
+        {
+          "id": "bytes-11998f4",
+          "kind": "bytes",
+          "address": "0x11998f4",
+          "hex": "0cf096e5",
+          "interpretation": "resume callback offset0xc = registration+0x28"
+        },
+        {
+          "id": "bytes-748f84",
+          "kind": "bytes",
+          "address": "0x748f84",
+          "hex": "ec339fe5003093e5010053e3a000001a",
+          "interpretation": "Skype external agents guard __AUTO_START_AGENTS==1"
+        },
+        {
+          "id": "bytes-8d5884",
+          "kind": "bytes",
+          "address": "0x8d5884",
+          "hex": "006083e5",
+          "interpretation": "Vudu wrapper writes native return to *Pi"
+        },
+        {
+          "id": "bytes-8d5a08",
+          "kind": "bytes",
+          "address": "0x8d5a08",
+          "hex": "006083e5",
+          "interpretation": "Skype wrapper writes native return to *Pi"
+        },
+        {
+          "id": "bytes-8d5d84",
+          "kind": "bytes",
+          "address": "0x8d5d84",
+          "hex": "007083e5",
+          "interpretation": "browser wrapper writes native return to *Pi"
+        },
+        {
+          "id": "bytes-1317530",
+          "kind": "bytes",
+          "address": "0x1317530",
+          "hex": "1c40d4e5000054e30800001a",
+          "interpretation": "browser script selection byte offset0x1c"
+        },
+        {
+          "id": "bytes-725c10",
+          "kind": "bytes",
+          "address": "0x725c10",
+          "hex": "000054e314519fe51b00001a",
+          "interpretation": "Vudu fork child guard"
+        },
+        {
+          "id": "table-7b2d0c",
+          "kind": "pointer",
+          "address": "0x7b2d0c",
+          "expected": "0x7b2d5c"
+        },
+        {
+          "id": "table-7b2d10",
+          "kind": "pointer",
+          "address": "0x7b2d10",
+          "expected": "0x7b2d68"
+        },
+        {
+          "id": "table-11997dc",
+          "kind": "pointer",
+          "address": "0x11997dc",
+          "expected": "0x1199990"
+        },
+        {
+          "id": "table-11997e8",
+          "kind": "pointer",
+          "address": "0x11997e8",
+          "expected": "0x11998c4"
+        },
+        {
+          "id": "ignored-resume-result-Vudu",
+          "kind": "bytes",
+          "address": "0x727b28",
+          "hex": "0000a0e3",
+          "interpretation": "mov r0,#0 after a_amb_resume_app: native start result is overwritten with success"
+        },
+        {
+          "id": "ignored-resume-result-Skype",
+          "kind": "bytes",
+          "address": "0x7b699c",
+          "hex": "0000a0e3",
+          "interpretation": "mov r0,#0 after a_amb_resume_app: native start result is overwritten with success"
+        },
+        {
+          "id": "ignored-resume-result-browser",
+          "kind": "bytes",
+          "address": "0x723d00",
+          "hex": "0000a0e3",
+          "interpretation": "mov r0,#0 after a_amb_resume_app: native start result is overwritten with success"
+        }
+      ]
+    },
+    {
+      "path": "res/X2/__system/bin/BivlLauncher.rel",
+      "sha256": "da40b497078300e509bec029718eb2536705234462e5b60a00b5bd615381258a",
+      "claims": [
+        {
+          "id": "branch-7138",
+          "kind": "branch",
+          "address": "0x7138",
+          "target": "0x55cc",
+          "link": true
+        },
+        {
+          "id": "branch-7230",
+          "kind": "branch",
+          "address": "0x7230",
+          "target": "0x55cc",
+          "link": true
+        },
+        {
+          "id": "bytes-711c",
+          "kind": "bytes",
+          "address": "0x711c",
+          "hex": "58f093e5",
+          "interpretation": "app lookup slot+0x58 SonyBrowser"
+        },
+        {
+          "id": "bytes-7208",
+          "kind": "bytes",
+          "address": "0x7208",
+          "hex": "58f093e5",
+          "interpretation": "app lookup slot+0x58 dynamic PseudoVuduPlayer"
+        },
+        {
+          "id": "pic-795c",
+          "kind": "pic_string",
+          "address": "0x795c",
+          "base": "0x12640",
+          "expected": "PseudoVuduPlayer"
+        },
+        {
+          "id": "pic-7980",
+          "kind": "pic_string",
+          "address": "0x7980",
+          "base": "0x12640",
+          "expected": "BBC_BROWSER"
+        },
+        {
+          "id": "pic-7984",
+          "kind": "pic_string",
+          "address": "0x7984",
+          "base": "0x12640",
+          "expected": "SonyBrowser"
+        },
+        {
+          "id": "pic-7988",
+          "kind": "pic_string",
+          "address": "0x7988",
+          "base": "0x12640",
+          "expected": "vudu"
+        }
+      ]
+    },
+    {
+      "path": "res/X2/__system/bin/PseudoVuduPlayer.rel",
+      "sha256": "682fbdf1927bc08c325841ab74c827599c2e3050555c92c9018ca8a1fd4a51aa",
+      "claims": [
+        {
+          "id": "branch-1b50",
+          "kind": "branch",
+          "address": "0x1b50",
+          "target": "0x1e2c",
+          "link": true
+        },
+        {
+          "id": "bytes-1e50",
+          "kind": "bytes",
+          "address": "0x1e50",
+          "hex": "6cf093e5",
+          "interpretation": "Playback interface dispatch slot+0x6c"
+        }
+      ]
+    },
+    {
+      "path": "res/X2/__system/bin/PseudoSkype.rel",
+      "sha256": "14e3f1ab52c2b75b1fe497b8c83ba56b67a5b4046fbde0a790474fe3139f6f52",
+      "claims": [
+        {
+          "id": "branch-5798",
+          "kind": "branch",
+          "address": "0x5798",
+          "target": "0x5fa4",
+          "link": true
+        },
+        {
+          "id": "bytes-60a8",
+          "kind": "bytes",
+          "address": "0x60a8",
+          "hex": "70f093e5",
+          "interpretation": "Playback interface dispatch slot+0x70"
+        }
+      ]
+    },
+    {
+      "path": "res/X2/__system/bin/PseudoWebBrowser.rel",
+      "sha256": "0bbb3f073ec59e4b9d4840a8b04614521d96dc1e7ce716c643490ff09115ba68",
+      "claims": [
+        {
+          "id": "branch-5bec",
+          "kind": "branch",
+          "address": "0x5bec",
+          "target": "0x6c18",
+          "link": true
+        },
+        {
+          "id": "bytes-6e84",
+          "kind": "bytes",
+          "address": "0x6e84",
+          "hex": "74f09ce5",
+          "interpretation": "Playback interface dispatch slot+0x74"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "resource": "res/X2/__system/xml/xMBarDesignData.prml",
+  "sha256": "74b37674091ceb7128865e218b0c6f17fd86b1409b4f9e158b340975cbacb105",
+  "bytes": 9424,
+  "changes_from_0634": {
+    "category_pos_x": {
+      "0634": "350",
+      "0635": "320"
+    },
+    "category_pos_y": {
+      "0634": "161.5",
+      "0635": "145.5"
+    },
+    "category_pos_y2": {
+      "0634": "161.5",
+      "0635": "145.5"
+    },
+    "category_spacing": {
+      "0634": "220",
+      "0635": "240"
+    },
+    "category_icon_w_highlight": {
+      "0634": "93",
+      "0635": "96"
+    },
+    "category_icon_h_highlight": {
+      "0634": "93",
+      "0635": "96"
+    },
+    "category_icon_w_normal": {
+      "0634": "67",
+      "0635": "56"
+    },
+    "category_icon_h_normal": {
+      "0634": "67",
+      "0635": "56"
+    },
+    "category_label_pos_y": {
+      "0634": "59.5",
+      "0635": "63.5"
+    },
+    "category_label_pos_y2": {
+      "0634": "47.5",
+      "0635": "51.5"
+    },
+    "category_label_pos_y3": {
+      "0634": "46.5",
+      "0635": "50.5"
+    },
+    "category_label_font_size": {
+      "0634": "24",
+      "0635": "28"
+    },
+    "category_label_spacing_v": {
+      "0634": "23",
+      "0635": "27"
+    },
+    "level_offset_pos_y": {
+      "0634": "109.5",
+      "0635": "125.5"
+    }
+  },
+  "render_on_player": "pending",
+  "renderer": "Sony XMB; not a replacement tile renderer"
+}

@@ -1,0 +1,53 @@
+{
+  "version": "M07.R.0635",
+  "publication": "not published",
+  "hardware_test": "pending",
+  "files": [
+    {
+      "name": "BDP-S580-clean-home-0635-experimental.iso",
+      "sha256": "8c3822c1e0eb39f19b1a27af4404e92f38008649737fc31b8752c30bc51945b4",
+      "bytes": 78848000
+    },
+    {
+      "name": "MSB07-FW.BIN",
+      "sha256": "aab15d4fc322e6c1d602fdcf57ce1bc3fc90f67d19118a17e79bf87a26cff0d8",
+      "bytes": 78473564
+    },
+    {
+      "name": "MSB07-FW.ID",
+      "sha256": "9478936a9406328119e3275e05d96f2c0c6af2f132d5affccffa941dc17bdf5a",
+      "bytes": 160
+    },
+    {
+      "name": "README.md",
+      "sha256": "26b0837555344b78e008e25d7330c33e7cc130a1cb97979af31624d0e19fb832",
+      "bytes": 3114
+    },
+    {
+      "name": "delta-check.json",
+      "sha256": "fe9686aa589220183f1b1d189cbc779182ecdcd77e90021cea3fb849da0eba30",
+      "bytes": 1170
+    },
+    {
+      "name": "layout-check.json",
+      "sha256": "dbc708f21f0abee58d7a43a5cf3c84f7f654544d678f78d5478ecb05c6186dc9",
+      "bytes": 1443
+    },
+    {
+      "name": "menu-check.json",
+      "sha256": "530379020396fa6d91b491aa66bc3c38f332c89925d0280e9ded6df81f43918c",
+      "bytes": 1822
+    },
+    {
+      "name": "reproduction-check.json",
+      "sha256": "1cd67fc06311f3ba2664f2bc490b229901639e2d3f7435321756141fb281dd7e",
+      "bytes": 3545
+    },
+    {
+      "name": "validation.json",
+      "sha256": "d753b751ea37f4805c245a4b2057d41006b2577db22a1001a2b24c92cf861a52",
+      "bytes": 3618
+    }
+  ],
+  "source_rebuild": "byte-identical ISO reproduced from the original Sony BIN/ID; tar and 7-Zip readback passed"
+}

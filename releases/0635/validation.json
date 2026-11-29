@@ -1,0 +1,78 @@
+{
+  "mode": "fixed-layout-same-length",
+  "original_sha256": "3b1b0a96bffeaab33054984bd64cf20a2172ba5772030bec90bcf39782f6f5f2",
+  "rebuilt_sha256": "09e2e72015269b7a02de198cf2b03ca5a8968c928e2bf4db266cd69fab8ad4f8",
+  "partition_size": 64466944,
+  "bytes_used": 64465490,
+  "changed_slots": [
+    {
+      "offset": 19851104,
+      "stored_size": 33066,
+      "decoded_size": 107862,
+      "before_sha256": "9983bf3ccfecc14444d49b8e43bc838f08d81882b3dec4c38b3d71c2a6e17ab3",
+      "after_sha256": "475c59c83ba2852d06558a0eb21c2ee249b8166dcd3e75e1e965adaac4dfcd28"
+    },
+    {
+      "offset": 20131422,
+      "stored_size": 36041,
+      "decoded_size": 112707,
+      "before_sha256": "8a05db9bcea7b1f28cc87e49560bc3359b1ff4d96838e42b0dd93cf2066db30a",
+      "after_sha256": "f7946bcde3e6888c596803da2d65485798c6264029a80a19561dd2da42df6921"
+    },
+    {
+      "offset": 28669647,
+      "stored_size": 39178,
+      "decoded_size": 130441,
+      "before_sha256": "d0b48c26882ac4ec7a6d0e9b671b8a71d2b0ffc894dc0ece0be6e1cecb22bf17",
+      "after_sha256": "96b38456a123a19a57a7e00811eb803f7b0ad5c4911137fb841c5bb8e3889185"
+    },
+    {
+      "offset": 30672517,
+      "stored_size": 9475,
+      "decoded_size": 63316,
+      "before_sha256": "0a96e6a4e5616adb1b38960950b608804c330b284e2e959d3b6a93943d28c997",
+      "after_sha256": "28292032f9f13b5d314579b09dfcd33e1684d79f14fad15612cdaa4a10f8271d"
+    },
+    {
+      "offset": 62635579,
+      "stored_size": 60024,
+      "decoded_size": 131072,
+      "before_sha256": "efa286aaf54ebff5484b738ceb930b7105e03ca6d753586bf9f7fb95a1061d3b",
+      "after_sha256": "6889458a1a1c0db5b814b2e68a4bf6c404702af9d32028c6d0102e7998765eb1"
+    }
+  ],
+  "requested_files": [
+    "res/X2/__system/bin/xMB_Plugin_Music.rel",
+    "res/X2/__system/bin/xMB_Plugin_Video.rel",
+    "res/X2/__system/hsinchuReg.xdb",
+    "res/X2/__system/xml/xMB_Category_Settings.prml",
+    "res/X2/__system/xml/xMB_Category_Video.prml",
+    "res/X2/__system/xml/xMBarDesignData.prml",
+    "usr/local/lib/libX2.so"
+  ],
+  "regular_files_verified": 1816,
+  "all_inode_metadata_unchanged": true,
+  "all_table_offsets_unchanged": true,
+  "metadata_and_trailer_byte_identical": true,
+  "device_compatibility": "not tested",
+  "package_version": "M07.R.0635",
+  "runtime_version": "M07.R.0631",
+  "source_iso_version": "M07.R.0634",
+  "iso_sha256": "8c3822c1e0eb39f19b1a27af4404e92f38008649737fc31b8752c30bc51945b4",
+  "iso_bytes": 78848000,
+  "members_sha256": {
+    "MSB07-FW.BIN": "aab15d4fc322e6c1d602fdcf57ce1bc3fc90f67d19118a17e79bf87a26cff0d8",
+    "MSB07-FW.ID": "9478936a9406328119e3275e05d96f2c0c6af2f132d5affccffa941dc17bdf5a"
+  },
+  "independent_filesystem_entries": 2084,
+  "replacements_sha256": {
+    "res/X2/__system/hsinchuReg.xdb": "d820b6c3c5e614a5e40d1bcd60f2aef4228795246302345d87ae8e4619c57500",
+    "res/X2/__system/xml/xMB_Category_Settings.prml": "6ba4e04f65a3cbb602010229b39e6817e227300d48968b73d5784ab1728f7840",
+    "res/X2/__system/xml/xMB_Category_Video.prml": "cb1428b9119d5d76b307fd5dc901a27f99a53ed22b2a62e5078ad212a64b7c82",
+    "res/X2/__system/xml/xMBarDesignData.prml": "74b37674091ceb7128865e218b0c6f17fd86b1409b4f9e158b340975cbacb105",
+    "usr/local/lib/libX2.so": "0d07f44f8c657fa1cc3814781baae285e38d42c51094640c19eb7deece648bf0",
+    "res/X2/__system/bin/xMB_Plugin_Music.rel": "38f26181f0b093fc0d36a91416b99b869e8dc752010131ae19b3dd1f925ecfe9",
+    "res/X2/__system/bin/xMB_Plugin_Video.rel": "bd0820adea3fb574ec11fb96e9bf45782e7d5ec9071c41d6bf2d524a596ff3c1"
+  },
+  "hardware_test": "pending"
+}

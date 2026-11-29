@@ -1,0 +1,11 @@
+# Firmware inputs and generated binary releases are local/release assets.
+/firmware/
+/dist/
+/build/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
+.DS_Store
+Thumbs.db

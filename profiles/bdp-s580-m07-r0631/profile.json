@@ -1,0 +1,14 @@
+{
+  "model": "BDP-S580",
+  "source_version": "M07.R.0631",
+  "target_version": "M07.R.0635",
+  "source_bin_sha256": "8a5e4be7dcbe80458b159371274a9d11551e0111c6cb89295aebdb69e220b093",
+  "source_id_sha256": "f57e34cc41d2565ef185a33e4d4e32532a14a0c955ff4805c706a2655878600a",
+  "source_rootfs_sha256": "3b1b0a96bffeaab33054984bd64cf20a2172ba5772030bec90bcf39782f6f5f2",
+  "rootfs_offset": 13820700,
+  "rootfs_size": 64466944,
+  "inner_checksum_offset": 78473552,
+  "reference_iso": "BDP-S580-clean-home-0635-experimental.iso",
+  "reference_iso_sha256": "8c3822c1e0eb39f19b1a27af4404e92f38008649737fc31b8752c30bc51945b4",
+  "runtime_version": "M07.R.0631"
+}

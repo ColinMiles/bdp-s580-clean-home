@@ -1,0 +1,64 @@
+{
+  "format": "s580-observed-cd-layout-v1",
+  "bytes": 78848000,
+  "metadata_sha256": "0a2261f40af21e63ff94f4852f574573938e5b51c0867c316772340f6f832d4c",
+  "members": {
+    "MSB07-FW.BIN": {
+      "offset": 63488,
+      "size": 78473564,
+      "sha256": "aab15d4fc322e6c1d602fdcf57ce1bc3fc90f67d19118a17e79bf87a26cff0d8"
+    },
+    "MSB07-FW.ID": {
+      "offset": 78538752,
+      "size": 160,
+      "sha256": "9478936a9406328119e3275e05d96f2c0c6af2f132d5affccffa941dc17bdf5a"
+    }
+  },
+  "metadata_blocks": [
+    {
+      "offset": 32768,
+      "zlib_base64": "eNpjdHYxMDBkZAj39HPxDw9WwAWCTS0M4n1d/ULjQ4I8HX0w5BmgIGUaiJyWwkAAMAIRCDNwcDBwQYS4RBDSYiBCiUEGwpNh4ABRHAx13EKi+vIvmGD6FUbBgAIfTyfHIGcPzzBXBWM9Cz3LYe5dIwMjM0NDQwsjQxNzY0MDgxcYAgZogAFDxWiiHemAYRSMgsECAIp7sIc="
+    },
+    {
+      "offset": 34816,
+      "zlib_base64": "eNpjcnYxMDBkZGAIZ8hkyGNIYchnKGcoZlDAgMEMpgwWDAYM8Qy+DK4MfgyhQFYIQxCDJ4Mjgw9QHgpSpoHIaSmq+q4M+ADQRkYQZuDgYOCCCHFJIKSlQIQSgyyEJ8vAAaI4GOq4hUT15V8wwfUrjMIBhTnAVJPEkMhQxJDMkAFklzGkAkWNGfSAaUWPwXJQuJF6iowMjMwMDQ0tjAxNzI0NDQxeYAgYoAFMLYwMCqNgRAOGUTAKBgsAAJ/hiAs="
+    },
+    {
+      "offset": 36864,
+      "zlib_base64": "eNr77+xiYGDIyDAKRsEoGAWjYBSMgpEDAMXaAhk="
+    },
+    {
+      "offset": 38912,
+      "zlib_base64": "eNrz9HPzVwhPTVHwyy9TMLRQMDK0MjG3MjZUMDIwMuPKyUxKLErOyCxLVTDWs9CzVCjLzynNTdXNTLENNrUwiPd19QuNDwnydPRhGAWjYBSMglEwCkbBkAEAYnQUig=="
+    },
+    {
+      "offset": 40960,
+      "zlib_base64": "eNrtwQEBAAAIgCD70f+dDQmYtpoAgD8O98IAHw=="
+    },
+    {
+      "offset": 45056,
+      "zlib_base64": "eNpjZAACGQZGhlEwCkbBKBgFo2AUjBgAAPdtAB8="
+    },
+    {
+      "offset": 49152,
+      "zlib_base64": "eNrtwQEBAAAIgCAb0v+bDQmYtpoAgD8O/8AAIA=="
+    },
+    {
+      "offset": 53248,
+      "zlib_base64": "eNpjZAACWQZGhlEwCkbBKBgFo2AUjBgAAP9oACA="
+    },
+    {
+      "offset": 57344,
+      "zlib_base64": "eNqbwCDDAAYyDBwgioOhjltIVF/+BRMDAyMQMTIEB7Az7nvPEBTEytgYEKHDmOsIUueYywTRB6UQAGZeiJsUIx/UMFTK2VWGUQ6iSg6m6y2UyiPkHkYqOoRhCoM8RJF8TOZaFpa1mTEgGT2zFwwQ2/h8g50MzOPdwvWcPP2sDcGB0OnnK8jIAJbQhUiAHdMIMqYxlxFiHiO6Y2D2hLgpMvJDLcFKMUxgODsVpHTq2QUQPQtQ3cQLd5Oni7Uh1EUCSC7ydCHGQTBLCDtoFIyCUTAKRsEwBAC1lFWl"
+    },
+    {
+      "offset": 59392,
+      "zlib_base64": "eNpTYpBlAANZBg4QxcFQxy0kqi//gomBgRGIGBmUCKlgtGKQh6iQj8lcy8KyNjMGpELP7AUDRIUEgy9DMIMTgwGDOYMugxtDOIMekOfJ4MdgwXB2Kkjj1LMLICYsQNUphkWnJ4MLwygYBaNgFIyCUTAKKAEAAYoWYg=="
+    },
+    {
+      "offset": 61440,
+      "zlib_base64": "eNrtj8ENwjAMRemVKTxBpR45BtelFkkc2W5FT4zDtOxAWoTEEHmnb8n+/5v03Z391alyeQ6XyxB8JlDBOyiPNwLOTopzyFUXFReUuIuVRzKwpRRRh0kUihg/YOJIYJs5JTBKITujlUjBCFCyB3QY2RDKco1sM+lxbIWQJ8bgLBlMFkXqoTrQ32KNrHYT7zLXEpyCbrBKXBJBrYP1CZev4S+Lc53SYdufGo1Go9Fo7HwAXlhBJg=="
+    }
+  ],
+  "note": "Only ISO filesystem metadata and padding; member payload extents are zeroed."
+}
